@@ -17,13 +17,13 @@
     <a href="https://kenseiamit.github.io/portfolio/?track=cloud"><code>Cloud &amp; SWE ↗</code></a>
   </p>
   <a href="https://kenseiamit.github.io"><img src="https://img.shields.io/badge/Personal%20Website-kenseiamit.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website"/></a>
-  <a href="https://kenseiamit.github.io/portfolio/"><img src="https://img.shields.io/badge/Full%2036--System%20Hub-%2Fportfolio-0F766E?style=for-the-badge&logo=rocket&logoColor=white" alt="Full 36-System Portfolio"/></a>
+  <a href="https://kenseiamit.github.io/portfolio/"><img src="https://img.shields.io/badge/Full%2037--System%20Hub-%2Fportfolio-0F766E?style=for-the-badge&logo=rocket&logoColor=white" alt="Full 37-System Portfolio"/></a>
   <a href="https://kenseiamit.github.io/blog/agentic-sre/"><img src="https://img.shields.io/badge/Latest%20Essay-Agentic%20SRE-4F46E5?style=for-the-badge&logo=readme&logoColor=white" alt="Latest Essay: Agentic SRE"/></a>
   <a href="https://www.linkedin.com/in/kenseiamit/"><img src="https://img.shields.io/badge/LinkedIn-in%2Fkenseiamit-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://huggingface.co/spaces/kenseiamit/agentops-governance-sandbox"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Live%20HF%20Sandbox-Try%20Zero--Key%20Demo-FFD21E?style=for-the-badge&labelColor=0F172A" alt="Hugging Face Live Demo"/></a>
   <a href="mailto:kenseiamit@gmail.com"><img src="https://img.shields.io/badge/Email-kenseiamit%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/kenseiAmit?tab=repositories"><img src="https://img.shields.io/badge/Public%20Systems-36%20Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/></a>
-  <a href="https://github.com/kenseiAmit?tab=repositories"><img src="https://img.shields.io/badge/GitHub%20Actions-17%20Passing%20Pipelines-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI"/></a>
+  <a href="https://github.com/kenseiAmit?tab=repositories"><img src="https://img.shields.io/badge/Public%20Systems-37%20Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/></a>
+  <a href="https://github.com/kenseiAmit?tab=repositories"><img src="https://img.shields.io/badge/GitHub%20Actions-18%20Passing%20Pipelines-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI"/></a>
   <a href="https://github.com/kenseiAmit?tab=stars"><img src="https://img.shields.io/badge/Curated%20Radar-4%20Star%20Lists-2563EB?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Stars"/></a>
   <br/><br/>
   <p>
@@ -112,6 +112,8 @@
 - **[credit-card-churn-ml-pipeline](https://github.com/kenseiAmit/credit-card-churn-ml-pipeline)** — Modular OOP & functional credit card attrition pipeline on `10,127` customer profiles (`95%` test accuracy, `0.84` minority churn F1, `10.0/10` Pylint).
 - **[automated-ml-drift-risk-monitor](https://github.com/kenseiAmit/automated-ml-drift-risk-monitor)** — Closed-loop corporate attrition monitoring & dynamic retraining service in Python & Flask with raw-comparison F1 drift detection and Cron automation.
 - **[Text-Summarizer-Project](https://github.com/kenseiAmit/Text-Summarizer-Project)** — Config-driven 4-stage Hugging Face `PEGASUS` abstractive dialogue summarization training & FastAPI serving pipeline.
+
+- **[pulmoscan-hardware-aware-onnx-radiology](https://github.com/kenseiAmit/pulmoscan-hardware-aware-onnx-radiology)** [![CI](https://github.com/kenseiAmit/pulmoscan-hardware-aware-onnx-radiology/actions/workflows/ci.yml/badge.svg)](https://github.com/kenseiAmit/pulmoscan-hardware-aware-onnx-radiology/actions/workflows/ci.yml) — Hardware-aware pediatric chest X-ray CNN & FP16 ONNX Runtime suite (`-98.46%` FLOPs, `2.77 MB` FP16 ONNX, `0.828 ms` `BS=1`, `27,295 sps` `BS=64`, `98.97%` clinical sensitivity, `5/5` SLAs met).
 
 #### 6. Cloud Architecture, Serverless AI & Software Engineering
 - **[aws-serverless-fraud-ml-pipeline](https://github.com/kenseiAmit/aws-serverless-fraud-ml-pipeline)** — Cloud-native credit card fraud platform migrating PySpark training to AWS Glue 4.0 (`10×` speedup via `.repartition(16).cache()`), S3-triggered Lambda retraining, and ECS Fargate FastAPI inference.
