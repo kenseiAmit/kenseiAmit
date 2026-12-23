@@ -33,8 +33,8 @@
     <a href="#3-agentic-ai-for-financial-services--quantitative-risk"><b>FinTech AI</b></a> ·
     <a href="#4-ai-security-adversarial-ml-red-teaming--governance"><b>AI Security &amp; GRC</b></a> ·
     <a href="#5-production-mlops-reproducible-workflows--drift-monitoring"><b>MLOps</b></a> ·
-    <a href="#7-healthcare-bioinformatics--life-sciences-ai"><b>Healthcare &amp; Life-Sciences</b></a> ·
-    <a href="#6-cloud-architecture-serverless-ai--software-engineering"><b>Cloud &amp; SWE</b></a>
+    <a href="#6-cloud-architecture-serverless-ai--software-engineering"><b>Cloud &amp; SWE</b></a> ·
+    <a href="#7-healthcare-bioinformatics--life-sciences-ai"><b>Healthcare &amp; Life-Sciences</b></a>
   </p>
   <p>
     <img src="https://img.shields.io/badge/Anthropic%20Claude-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/>
@@ -139,3 +139,4 @@
 - **Agentic AI & Protocols:** Anthropic Claude & Agent SDK · Google ADK · LangGraph / LangChain · Microsoft Semantic Kernel · LlamaIndex · PydanticAI · MCP · A2A JSON-RPC
 - **AI Security, Eval & LLMOps:** RAGAS · Arize Phoenix (OpenTelemetry) · AWS Bedrock Guardrails · LLM Guard / Presidio · PyTorch Adversarial ML (FGSM / Poisoning) · SHAP · STRIDE-ML · MITRE ATLAS · EU AI Act GRC
 - **Cloud, Data & MLOps:** Python · TypeScript · SQL · PySpark (AWS Glue) · FastAPI · MLflow · DVC · Hydra · Weights & Biases · ChromaDB / FAISS · Docker · CloudFormation · AWS (ECS Fargate, Lambda, S3, Orgs) · GCP (Vertex AI) · Azure AI Foundry
+- **Healthcare, Bioinformatics & SaMD:** `pydicom` · `nibabel` · Orthanc PACS · `openFDA FAERS` · PubMed / ClinVar / ChEMBL / Open Targets · `TensorFlow Probability` · `Aequitas` · Grad-CAM · FDA 510(k) SaMD Validation
